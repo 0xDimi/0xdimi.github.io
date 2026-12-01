@@ -97,6 +97,34 @@
     "logo": "logos/alea.svg"
   },
   {
+    "kind": "sector_reports",
+    "slug": "prediction-markets-2",
+    "title": "Prediction Markets 2",
+    "subtitle": "Demand, liquidity, and the barriers to adoption",
+    "published": "July 3, 2024",
+    "source": "https://alearesearch.io/reports/perspectives/prediction-markets-2",
+    "pdf": "pdfs/prediction-markets-2.pdf",
+    "pages": 33,
+    "figures": 29,
+    "bytes": 3336804,
+    "summary": "A 2024 follow-up on demand, liquidity, adoption challenges, and market design.",
+    "logo": "logos/alea.svg"
+  },
+  {
+    "kind": "sector_reports",
+    "slug": "prediction-markets",
+    "title": "Prediction Markets",
+    "subtitle": "Market structure and the opportunity for crypto prediction markets",
+    "published": "November 1, 2023",
+    "source": "https://alearesearch.io/reports/perspectives/prediction-markets",
+    "pdf": "pdfs/prediction-markets.pdf",
+    "pages": 19,
+    "figures": 19,
+    "bytes": 3162052,
+    "summary": "A 2023 sector report on prediction-market structure, business models, and market opportunity.",
+    "logo": "logos/alea.svg"
+  },
+  {
     "kind": "quarterly_reports",
     "slug": "hyperliquid-q3-2026",
     "title": "Hyperliquid: Q3 2026",

@@ -1,5 +1,29 @@
 [
   {
+    "kind": "sector_reports",
+    "slug": "prediction-markets",
+    "title": "Prediction Markets",
+    "subtitle": "Market structure and the opportunity for crypto prediction markets",
+    "published": "November 1, 2023",
+    "source": "https://alearesearch.io/reports/perspectives/prediction-markets",
+    "pdf": "pdfs/prediction-markets.pdf",
+    "pages": 19,
+    "figures": 19,
+    "bytes": 3162052
+  },
+  {
+    "kind": "sector_reports",
+    "slug": "prediction-markets-2",
+    "title": "Prediction Markets 2",
+    "subtitle": "Demand, liquidity, and the barriers to adoption",
+    "published": "July 3, 2024",
+    "source": "https://alearesearch.io/reports/perspectives/prediction-markets-2",
+    "pdf": "pdfs/prediction-markets-2.pdf",
+    "pages": 33,
+    "figures": 29,
+    "bytes": 3336804
+  },
+  {
     "kind": "theses",
     "slug": "stacks-thesis",
     "title": "Stacks",

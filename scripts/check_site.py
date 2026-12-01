@@ -17,8 +17,8 @@ SITE = ROOT / "docs"
 
 def main() -> None:
     manifest = json.loads((SITE / "manifest.json").read_text())
-    if len(manifest) != 45:
-        raise RuntimeError(f"Expected 45 work samples, found {len(manifest)}")
+    if len(manifest) != 47:
+        raise RuntimeError(f"Expected 47 work samples, found {len(manifest)}")
     aave = next((item for item in manifest if item["slug"] == "aave"), None)
     if not aave or aave["kind"] != "memos" or aave["published"] != "February 26, 2026" or aave["source"] != "https://alearesearch.io/reports/memos/aave" or aave.get("provenance") != "alea":
         raise RuntimeError("Aave memo metadata is missing or incorrect")
@@ -54,6 +54,8 @@ def main() -> None:
     if derive_quarterly.get("published") != "October 28, 2026" or derive_quarterly.get("provenance") != "alea" or derive_quarterly.get("pdf") != "pdfs/derive-q3-2026.pdf":
         raise RuntimeError("Derive Q3 source access or publication metadata is incorrect")
     sector_sources = {
+        "prediction-markets": "https://alearesearch.io/reports/perspectives/prediction-markets",
+        "prediction-markets-2": "https://alearesearch.io/reports/perspectives/prediction-markets-2",
         "securitize": "https://alearesearch.io/reports/deep-dives/securitize",
         "vaneck": "https://alearesearch.io/reports/deep-dives/vaneck",
         "tokenized-stocks-ecosystem-2026": None,
@@ -226,8 +228,8 @@ def main() -> None:
             raise RuntimeError(f"Featured card does not use its cover: {slug}")
     if soup.select(".performance, .performance-method"):
         raise RuntimeError("Performance section was not fully removed")
-    if pdf_count != 37:
-        raise RuntimeError(f"Expected 37 linked PDFs, found {pdf_count}")
+    if pdf_count != 39:
+        raise RuntimeError(f"Expected 39 linked PDFs, found {pdf_count}")
     print(f"PASS: {pdf_count} linked PDFs and {len(rooms)} data rooms; all PDF pages nonblank; {total_bytes / 1024 / 1024:.1f} MiB total")
 
 

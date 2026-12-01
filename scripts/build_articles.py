@@ -26,9 +26,11 @@ ROOT = Path(__file__).resolve().parents[1]
 PDF_DIR = ROOT / "docs" / "pdfs"
 DEFAULT_CHROME = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 CHROME = os.environ.get("PORTFOLIO_CHROME") or (str(DEFAULT_CHROME) if DEFAULT_CHROME.exists() else None)
-AS_OF = "12 November 2026"
+AS_OF = "1 December 2026"
 
 ARTICLES = [
+    ("perspectives", "prediction-markets", "prediction-markets"),
+    ("perspectives", "prediction-markets-2", "prediction-markets-2"),
     ("perspectives", "stacks", "stacks-thesis"),
     ("perspectives", "threshold-network", "threshold-network-thesis"),
     ("perspectives", "solv-protocol", "solv-protocol-thesis"),
@@ -52,6 +54,8 @@ ARTICLES = [
 ]
 
 SUBTITLES = {
+    "prediction-markets": "Market structure and the opportunity for crypto prediction markets",
+    "prediction-markets-2": "Demand, liquidity, and the barriers to adoption",
     "threshold-network": "Bitcoin collateral and the tBTC bridge",
     "solv-protocol": "Bitcoin liquidity and yield strategies",
     "stacks": "Bitcoin staking and the STX economy",
@@ -67,7 +71,7 @@ SUBTITLES = {
     "pendle-one-venue-all-of-fixed-income": "One Venue, All of Fixed Income",
 }
 
-SECTOR_REPORTS = {"rwa-perpetuals", "when-agents-pay"}
+SECTOR_REPORTS = {"rwa-perpetuals", "when-agents-pay", "prediction-markets", "prediction-markets-2"}
 
 
 def source_image_url(src: str, base_url: str) -> str:
@@ -81,6 +85,8 @@ def source_image_url(src: str, base_url: str) -> str:
 
 
 def clean_article(article, base_url: str) -> str:
+    for button in article.select("button:has(img)"):
+        button.unwrap()
     for unwanted in article.select("script, style, button, audio, iframe"):
         unwanted.decompose()
 
@@ -198,10 +204,15 @@ def build_one(browser, kind: str, slug: str, filename: str) -> dict:
         published = datetime.fromisoformat(published_meta["content"].replace("Z", "+00:00")).strftime("%B %-d, %Y")
     figure_count = len(article.select("figure"))
     clean = clean_article(article, source)
+    if len(article.select("figure img")) != figure_count:
+        raise ValueError(f"Figure images were lost while preparing {source}")
     portfolio_kind = "theses" if slug in {"threshold-network", "solv-protocol", "stacks"} else "sector_reports" if slug in SECTOR_REPORTS else {"perspectives": "strategies", "benchmark": "quarterly_reports"}.get(kind, kind)
     cover_kind = {"sector_reports": "Sector Report", "strategies": "Strategy", "quarterly_reports": "Quarterly Report", "theses": "Thesis", "memos": "Memo"}[portfolio_kind]
+    cover = cover_html(title, subtitle, cover_kind, published, source)
+    if slug in {"prediction-markets", "prediction-markets-2"}:
+        cover = cover.replace("Originally published by Alea Research", "Available from Alea Research")
     doc = f"""<!doctype html><html><head><meta charset="utf-8"><title>{html.escape(title)}</title><style>{CSS}</style></head><body>
-      {cover_html(title, subtitle, cover_kind, published, source)}
+      {cover}
       <div class="article-kicker">ALEA RESEARCH / {kind.upper()} / {html.escape(published)}</div>
       {clean}
       </body></html>"""
