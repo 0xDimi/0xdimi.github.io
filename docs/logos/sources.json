@@ -23,5 +23,9 @@
   "steakhouse": {"file": "steakhouse.webp", "source": "https://icons.llamao.fi/icons/protocols/steakhouse-financial"},
   "re": {"file": "re.png", "source": "https://re.xyz/icon.png"},
   "theo": {"file": "theo.svg", "source": "https://theo.xyz/"},
-  "usdai": {"file": "usdai.svg", "source": "https://docs.usd.ai/brand-guidelines/logo"}
+  "usdai": {"file": "usdai.svg", "source": "https://docs.usd.ai/brand-guidelines/logo"},
+  "canton": {"file": "canton.png", "source": "https://cdn.prod.website-files.com/6ac62bfc6cb60783c84b1578/6ac658ca04fa132ed33b1531_Canton-Favicon.png (512px icon linked by https://www.canton.network/)"},
+  "bitwise": {"file": "bitwise.ico", "source": "https://bitwiseinvestments.com/favicon/favicon_production.ico (240px official icon)"},
+  "vaneck": {"file": "vaneck.svg", "source": "https://www.vaneck.com/globalassets/home/ucits/home/icons/logo-white.svg (official wordmark centered on a blue circular background)"},
+  "securitize": {"file": "securitize.svg", "source": "https://securitize.io/favicon.svg"}
 }

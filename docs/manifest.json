@@ -22,7 +22,7 @@
     "provenance": "alea",
     "pages": 28,
     "summary": "A company deep dive into Bitwise\u2019s research, investment products, and staking business.",
-    "logo": "logos/alea.svg"
+    "logo": "logos/bitwise.ico"
   },
   {
     "kind": "sector_reports",
@@ -35,7 +35,7 @@
     "pdf": "pdfs/vaneck-deep-dive.pdf",
     "pages": 24,
     "summary": "A deep dive into VanEck\u2019s digital asset products and investment approach.",
-    "logo": "logos/alea.svg"
+    "logo": "logos/vaneck.svg"
   },
   {
     "kind": "sector_reports",
@@ -48,7 +48,7 @@
     "provenance": "alea",
     "pages": 24,
     "summary": "A company deep dive into Securitize\u2019s onchain securities register and business model.",
-    "logo": "logos/alea.svg"
+    "logo": "logos/securitize.svg"
   },
   {
     "kind": "sector_reports",
@@ -148,7 +148,7 @@
     "provenance": "alea",
     "pages": 59,
     "summary": "Q3 review of Canton\u2019s traffic, token burn, rewards, ecosystem, and valuation.",
-    "logo": "logos/alea.svg"
+    "logo": "logos/canton.png"
   },
   {
     "kind": "quarterly_reports",

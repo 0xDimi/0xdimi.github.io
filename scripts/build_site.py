@@ -112,13 +112,13 @@ FEATURED_COVERS = {
 }
 DISPLAY_TITLES = {"hyperliquid": "Hyperliquid: Exchange Thesis", "hyperliquid-2": "Hyperliquid: HIP-4", "etherfi-q1-2026": "Ether.fi: Q1 2026", "threshold-q1-26": "Threshold: Q1 2026", "stacks-q3-2026": "Stacks: Q3 2026"}
 REPORT_LOGOS = {
-    "canton-q3-2026": "alea",
-    "bitwise": "alea",
+    "canton-q3-2026": "canton",
+    "bitwise": "bitwise",
     "prediction-markets": "alea",
     "prediction-markets-2": "alea",
-    "securitize": "alea",
+    "securitize": "securitize",
     "como-1907": "dimi",
-    "vaneck": "alea",
+    "vaneck": "vaneck",
     "threshold-network-thesis": "threshold",
     "solv-protocol-thesis": "alea",
     "stacks-thesis": "stacks",
