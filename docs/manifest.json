@@ -13,6 +13,19 @@
   },
   {
     "kind": "sector_reports",
+    "slug": "bitwise",
+    "title": "Bitwise",
+    "subtitle": "The Digital Asset Specialist",
+    "published": "December 1, 2026",
+    "source": "https://alearesearch.io/reports/deep-dives/bitwise",
+    "pdf": "pdfs/bitwise-deep-dive.pdf",
+    "provenance": "alea",
+    "pages": 28,
+    "summary": "A company deep dive into Bitwise\u2019s research, investment products, and staking business.",
+    "logo": "logos/alea.svg"
+  },
+  {
+    "kind": "sector_reports",
     "slug": "vaneck",
     "title": "VanEck",
     "subtitle": "Company deep dive",
@@ -122,6 +135,19 @@
     "figures": 19,
     "bytes": 3162052,
     "summary": "A 2023 sector report on prediction-market structure, business models, and market opportunity.",
+    "logo": "logos/alea.svg"
+  },
+  {
+    "kind": "quarterly_reports",
+    "slug": "canton-q3-2026",
+    "title": "Canton: Q3 2026",
+    "subtitle": "Q3 2026 \u00b7 Institutional Settlement",
+    "published": "November 18, 2026",
+    "source": "https://alearesearch.io/reports/benchmark/canton-q3-2026",
+    "pdf": "pdfs/canton-q3-2026.pdf",
+    "provenance": "alea",
+    "pages": 59,
+    "summary": "Q3 review of Canton\u2019s traffic, token burn, rewards, ecosystem, and valuation.",
     "logo": "logos/alea.svg"
   },
   {
